@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Login Page</title>
+</head>
+<body>
+    <form th:action="@{/login}" method="post">
+        <label for="loginid">Login ID</label>
+        <input type="text" id="loginid" name="login" placeholder="Login ID" required>
+        <label for="pwd">Password</label>
+        <input type="password" id="pwd" name="password" placeholder="Password" required>
+        <button type="submit">Submit</button>
+     </form>
+    <a  href="registration"> <button aligh=center>Register Now!</button> </a>
+    <p th:if="${error}" th:text="${error}"></p>
+</body>
+</html>

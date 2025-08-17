@@ -1,0 +1,40 @@
+
+
+>>Install sqlserver express version
+>> enable SA user and do the below 
+>> change security type from windows authentication to sql server authentication and give username and pass as per properties file
+>> create makerhakerproj db and assign this as defaut db to sa user.
+>> Go to sqlserver configuration allow TCP/IP connection all with pot 1433
+-----------------------------------------------------------------------------------------------------------------------------------------
+sqlserver 
+username :- sa
+pass:- sql123
+db - makerchakerproj
+---------------------------------------------------------------------------------------------------------------------------------------------
+>>Use below sql comands 
+use makerchakerproj
+drop table tab;
+Select * from users;
+Insert into  users  ( login , password) values ( 'admin' , 'admin');
+delete from users;
+BEGIN TRANSACTION
+COMMIT TRANSACTION;
+---------------------------------------------------------------------------------------------------------------------------------------------
+>>Use below URL to access app.
+http://localhost:8080/login  
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+convert this app to run on external server using steps that we use convert app to run on external server?
+>add war package
+>exlude embeded tomcat
+>exxtend servelet initializer class to mainmethod
+
+
+>>>>>>>>NOTE:-  need to add below feature  
+             1. Register user page and code configuratio  is done  but noT	tested 
+			 2. passencoder for password 
+			 4. user wrong and pass wrong , user name correct and pass worong vice versa testing (WHITELABLE ERROR ON THIS CONDITIONS GETTING)
+			 
+			 NOTE:-  	THIS PROJECT HAS MANY THISNGS TO IMPROVE.
